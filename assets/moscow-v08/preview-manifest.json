@@ -1,0 +1,14 @@
+{
+  "version": "V08",
+  "source": "TC_CITY_MOSCOW_V08.blend",
+  "modules": [
+    "square.glb",
+    "vegetation.glb",
+    "street-business.glb",
+    "street-medical.glb",
+    "street-3d.glb",
+    "street-illustration.glb",
+    "street-stitch.glb",
+    "street-lamps.glb"
+  ]
+}
